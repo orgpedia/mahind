@@ -8,49 +8,53 @@
     "sha1": "GORAG5XRIMPKFUTJ2R4R6DQ6CV23M7IT"
   },
   "state": {
-    "last_revision": 22,
+    "last_revision": 38,
     "edits_file": "20100821195112001.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {
-      "page_ocr": {
-        "status": "waiting",
-        "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahind/flow/build_doc_/batches/deferred.jsonl)",
-        "at": "2026-12-15T06:15:59.710723+00:00"
-      }
-    },
+    "steps": {},
     "steps_seen": {
       "import": "a1bc45c500962218ac47c37e9b05f6103416518f4b007d8c1940e8861f9186db a1bc45c500962218ac47c37e9b05f6103416518f4b007d8c1940e8861f9186db 1",
       "text": "fbbdebe12f79471a bb9dcbb1ac23c744 1",
       "text_kind": "5d443c40126176df a1d48fbdee1afc7b 1",
-      "page_ocr": "- - 1",
-      "ocr_doubt": "6246351620c98e13 9b13538ac75b6cb5 1",
-      "budget_ocr": "2a7278918396df3b bb8d88570fc64af5 1",
+      "page_ocr": "881e5f52945c199f f858c074e60784d8 1",
+      "ocr_doubt": "2e1d2b60b99576d5 12d96de20ec95f44 1",
+      "budget_ocr": "1e41213cb5660d2b 90fc63c84febd10e 1",
       "gcv_page": "- - 0",
-      "words": "2df8409b1f25d6e5 f6d662bea7e8afdc 1",
-      "text_check": "28111a0238180d0b 189b88132b978112 1",
-      "shapes": "f7e0ed5016fd58d2 9d6c7b21265b1ff2 1",
-      "lines": "3788b85b682d969c 76dd87a61dde7d08 1",
-      "layout": "4b6a43e3add899b6 52cd39f76bd25730 1",
-      "tables": "a550a30bebd2b0e3 89e65a07890532bb 1",
-      "table_check": "c26f05b8491052b0 3d38fec0b5824216 1",
-      "split": "18088f5645d4ae1d fa4dc695f8840de7 1",
-      "roles": "b6c313639bf2672a 81150b34edcc0ffc 1",
-      "lists": "fc1bfbd994736032 e0df4503b62ba89a 1",
-      "role_check": "dd8ec5d1a2dcf483 d886ef48a2389e80 1",
-      "block_check": "2bc534c0f2476a28 8a1673207d1da4d1 1",
-      "values": "64f0394d7cf043b2 452f5ddb352b0ef9 1",
-      "issues_report": "9946c84d105bf0fe - 1",
-      "repeats_report": "775172b156bec204 - 1",
-      "tables_report": "af6d1b9e99a8f04a - 1"
+      "words": "56a8f8f85ccaaed2 1a20d5f3b91876a7 1",
+      "text_check": "81a80620c852beb7 058fadfde2b35517 1",
+      "shapes": "da46e6fe9231745c 0b14988ce14479a1 1",
+      "lines": "ddc676712144ee3e 98387f3128e7f76d 1",
+      "layout": "c51b7af6e392674e 16f9bca3cee5b009 1",
+      "tables": "8acfa5f346674b07 5f9cd3d6d0be730b 1",
+      "table_check": "60fad9697130e7f4 6ea05bc9bde72029 1",
+      "split": "1fcd06a12340fa87 dca3e36d9863a2ee 1",
+      "roles": "7d0b3a6b9f9c5bb5 779de00056c49f5d 1",
+      "lists": "800fd2a397744396 0c65db9213cca166 1",
+      "role_check": "c6e7f9057148ba64 f521fea7f9e9dd71 1",
+      "block_check": "9f662a6e89d30e8d 38f63f9ce344b584 1",
+      "values": "0c3b7278d5472895 c97c1ee9a794f2af 1",
+      "issues_report": "bcc6d77c6dcfccee - 1",
+      "repeats_report": "6e441b450eb6c91f - 1",
+      "tables_report": "00108a45ed1ac2ac - 1"
     }
   },
-  "status": "waiting",
+  "status": "done",
   "issues": {
-    "total": 6,
+    "total": 9,
     "by_code": {
+      "core:block_unfinished": {
+        "severity": "info",
+        "count": 2,
+        "step": "block_check"
+      },
       "core:role_missing": {
         "severity": "warning",
-        "count": 4,
+        "count": 3,
+        "step": "role_check"
+      },
+      "core:section_missing": {
+        "severity": "warning",
+        "count": 1,
         "step": "role_check"
       },
       "core:text_by_ocr": {
@@ -62,6 +66,11 @@
         "severity": "info",
         "count": 1,
         "step": "text"
+      },
+      "core:text_suspect": {
+        "severity": "info",
+        "count": 1,
+        "step": "text_check"
       }
     }
   },
@@ -150,21 +159,22 @@
       "task": "value_tagger",
       "version": "1",
       "config_hash": "a4cacb04eb078be5"
+    },
+    "page_ocr": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "d4c394364a300c45"
     }
   },
   "pages": 2,
   "image_pages": 1,
   "output": {
     "path": "../../export/build_doc_/20100821195112001.pdf.govdoc.json.zst",
-    "sha256": "9a7ffcc46ccc589fb828d5c755d139c3aadcdc75d675a479f551c9e8fc5dac99",
-    "sha1": "PUBULBJMUMNLIUCNFURWUQIBCNWOHLFQ",
-    "size": 8623,
-    "revision": 22
+    "sha256": "998602e57361547b57f92adac6d6bde13268971629bc4dbef53b698d5dc16bfd",
+    "sha1": "L3R5LTXG7E7JYKX5YD4FDA6NBGXQWGGI",
+    "size": 13879,
+    "revision": 38
   },
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "unread_pages": 1,
-  "problem": {
-    "step": "page_ocr",
-    "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahind/flow/build_doc_/batches/deferred.jsonl)"
-  }
+  "fingerprint": "bacefd73645b3d29"
 }
